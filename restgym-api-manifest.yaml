@@ -1,0 +1,26 @@
+# RESTgym API manifest
+manifest_version: 1
+
+id: restcountries
+name: REST Countries
+version: "2.0.5"                  # pom.xml of the original repository; data of May 2020, commit 52611ec
+description: Information about countries via a RESTful API.
+domain: open-data
+license: MPL-2.0
+repository: https://github.com/apilayer/restcountries
+technology:
+  language: java
+  framework: RESTEasy             # 3.1.4, on Jetty 9.2.2
+
+original_specification:           # OpenAPI 3.0.0, written for the WebFuzzing Dataset in 2020 (the API has none)
+  version: "3.0"
+  format: yaml
+  origin: manual
+  created_by: WebFuzzing Dataset developers
+  file: original/restcountries-openapi.yaml
+  source: https://github.com/WebFuzzing/Dataset/blob/915859080da033fc36feae54bab3ad4a7b04e872/jdk_8_maven/cs/rest/original/restcountries/src/main/resources/static/openapi.yaml
+
+authentication: none
+
+server_errors:
+  similarity_threshold: 0.7       # default: there is only one generic error
